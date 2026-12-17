@@ -93,4 +93,4 @@ The game-production template's engine, 3D, shader, audio, and storefront skills 
 
 ---
 
-_Synced from [`wiki/SKILLS.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/SKILLS.md) at `fc306426f4c7` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/SKILLS.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/SKILLS.md) at `1824a622e39b` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

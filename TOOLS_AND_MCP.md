@@ -115,4 +115,4 @@ The owner holds all credentials. Agents request access and never commit secrets 
 
 ---
 
-_Synced from [`wiki/TOOLS_AND_MCP.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/TOOLS_AND_MCP.md) at `fc306426f4c7` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/TOOLS_AND_MCP.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/TOOLS_AND_MCP.md) at `1824a622e39b` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

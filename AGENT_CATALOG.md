@@ -71,4 +71,4 @@ Three read-only personas (`usability_tester_newcomer`, `usability_tester_chaos_b
 
 ---
 
-_Synced from [`wiki/AGENT_CATALOG.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/AGENT_CATALOG.md) at `fc306426f4c7` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/AGENT_CATALOG.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/AGENT_CATALOG.md) at `1824a622e39b` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

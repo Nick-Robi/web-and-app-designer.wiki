@@ -89,4 +89,4 @@ Code says *what*; only single-line `WHY(<kind>):` comments (`spec`, `platform`, 
 
 ---
 
-_Synced from [`wiki/GOVERNANCE_CI_AND_COMPLIANCE.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/GOVERNANCE_CI_AND_COMPLIANCE.md) at `fc306426f4c7` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/GOVERNANCE_CI_AND_COMPLIANCE.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/GOVERNANCE_CI_AND_COMPLIANCE.md) at `1824a622e39b` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._

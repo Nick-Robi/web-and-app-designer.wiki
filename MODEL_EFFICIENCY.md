@@ -66,4 +66,4 @@ python scripts/model_efficiency.py sync-gemini
 
 ---
 
-_Synced from [`wiki/MODEL_EFFICIENCY.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/MODEL_EFFICIENCY.md) at `fc306426f4c7` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
+_Synced from [`wiki/MODEL_EFFICIENCY.md`](https://github.com/Nick-Robi/web-and-app-designer/blob/main/wiki/MODEL_EFFICIENCY.md) at `1824a622e39b` by `scripts/wiki_sync.py`. Edit the repository copy; direct wiki edits are overwritten on the next sync._
